@@ -18,4 +18,5 @@ venv/
 test/
 
 #
-.vscode
+config.bat
+node_modules
